@@ -1,0 +1,13 @@
+local_data/
+local_results/
+.venv/
+__pycache__/
+*.parquet
+*.npz
+*.npy
+*.mp4
+.env
+reviewer-brief.md
+private/
+evaluator/
+*.pyc

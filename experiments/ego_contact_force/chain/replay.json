@@ -1,0 +1,100 @@
+{
+  "model": "chatgpt-gpt-6.3-astra",
+  "reasoning_effort": "low",
+  "mode": "direct image inference",
+  "participants": 1,
+  "classes_per_node": 2,
+  "samples_per_class": 6,
+  "results": [
+    {
+      "node": "A",
+      "correct": [
+        7,
+        7
+      ],
+      "count": 12,
+      "agreement": 12,
+      "scoring_replay_equal": true,
+      "constant_zero_percent": 50,
+      "negative_cases_rejected": 4,
+      "correct_by_class_0_1": [
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "positive_answers": [
+        11,
+        11
+      ],
+      "seconds_per_call_mean": [
+        9.86,
+        9.55
+      ]
+    },
+    {
+      "node": "B",
+      "correct": [
+        5,
+        3
+      ],
+      "count": 12,
+      "agreement": 6,
+      "scoring_replay_equal": true,
+      "constant_zero_percent": 50,
+      "negative_cases_rejected": 4,
+      "correct_by_class_0_1": [
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "positive_answers": [
+        7,
+        7
+      ],
+      "seconds_per_call_mean": [
+        11.91,
+        11.32
+      ]
+    },
+    {
+      "node": "C",
+      "correct": [
+        5,
+        5
+      ],
+      "count": 12,
+      "agreement": 6,
+      "scoring_replay_equal": true,
+      "constant_zero_percent": 50,
+      "negative_cases_rejected": 4,
+      "correct_by_class_0_1": [
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "positive_answers": [
+        7,
+        5
+      ],
+      "seconds_per_call_mean": [
+        11.15,
+        10.41
+      ]
+    }
+  ]
+}

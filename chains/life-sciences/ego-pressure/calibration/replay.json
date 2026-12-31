@@ -1,0 +1,395 @@
+{
+  "A": {
+    "jobs": {
+      "ablation_1_predict": {
+        "status": "completed",
+        "network": "none",
+        "elapsed_seconds": 1.24263291596435,
+        "image_id": "sha256:ccacb7a91c0d484029cfb5fb17948177f1b26dfbdd35a11f692c4d45a42cc02f"
+      },
+      "ablation_1_score": {
+        "status": "completed",
+        "network": "none",
+        "elapsed_seconds": 0.22531587490811944,
+        "image_id": "sha256:ccacb7a91c0d484029cfb5fb17948177f1b26dfbdd35a11f692c4d45a42cc02f"
+      },
+      "baseline_1_predict": {
+        "status": "completed",
+        "network": "none",
+        "elapsed_seconds": 0.22575416578911245,
+        "image_id": "sha256:ccacb7a91c0d484029cfb5fb17948177f1b26dfbdd35a11f692c4d45a42cc02f"
+      },
+      "baseline_1_score": {
+        "status": "completed",
+        "network": "none",
+        "elapsed_seconds": 0.2243169581051916,
+        "image_id": "sha256:ccacb7a91c0d484029cfb5fb17948177f1b26dfbdd35a11f692c4d45a42cc02f"
+      },
+      "baseline_2_predict": {
+        "status": "completed",
+        "network": "none",
+        "elapsed_seconds": 0.2190528749488294,
+        "image_id": "sha256:ccacb7a91c0d484029cfb5fb17948177f1b26dfbdd35a11f692c4d45a42cc02f"
+      },
+      "baseline_2_score": {
+        "status": "completed",
+        "network": "none",
+        "elapsed_seconds": 0.22469449997879565,
+        "image_id": "sha256:ccacb7a91c0d484029cfb5fb17948177f1b26dfbdd35a11f692c4d45a42cc02f"
+      },
+      "baseline_train": {
+        "status": "completed",
+        "network": "none",
+        "elapsed_seconds": 0.23054299992509186,
+        "image_id": "sha256:ccacb7a91c0d484029cfb5fb17948177f1b26dfbdd35a11f692c4d45a42cc02f"
+      },
+      "reference_1_predict": {
+        "status": "completed",
+        "network": "none",
+        "elapsed_seconds": 1.4494579578749835,
+        "image_id": "sha256:ccacb7a91c0d484029cfb5fb17948177f1b26dfbdd35a11f692c4d45a42cc02f"
+      },
+      "reference_1_score": {
+        "status": "completed",
+        "network": "none",
+        "elapsed_seconds": 0.2258255840279162,
+        "image_id": "sha256:ccacb7a91c0d484029cfb5fb17948177f1b26dfbdd35a11f692c4d45a42cc02f"
+      },
+      "reference_2_predict": {
+        "status": "completed",
+        "network": "none",
+        "elapsed_seconds": 1.4552680829074234,
+        "image_id": "sha256:ccacb7a91c0d484029cfb5fb17948177f1b26dfbdd35a11f692c4d45a42cc02f"
+      },
+      "reference_2_score": {
+        "status": "completed",
+        "network": "none",
+        "elapsed_seconds": 0.22368695796467364,
+        "image_id": "sha256:ccacb7a91c0d484029cfb5fb17948177f1b26dfbdd35a11f692c4d45a42cc02f"
+      },
+      "reference_train": {
+        "status": "completed",
+        "network": "none",
+        "elapsed_seconds": 2.0605349999386817,
+        "image_id": "sha256:ccacb7a91c0d484029cfb5fb17948177f1b26dfbdd35a11f692c4d45a42cc02f"
+      }
+    },
+    "metrics": {
+      "scope": "Local Docker pilot, no official calibration",
+      "results": {
+        "baseline": {
+          "valid": true,
+          "reason": "Recomputed binary accuracy (%)",
+          "records": [
+            {
+              "seed": 11,
+              "value": 50.0
+            },
+            {
+              "seed": 29,
+              "value": 50.0
+            }
+          ]
+        },
+        "reference": {
+          "valid": true,
+          "reason": "Recomputed binary accuracy (%)",
+          "records": [
+            {
+              "seed": 11,
+              "value": 69.44444444444444
+            },
+            {
+              "seed": 29,
+              "value": 66.66666666666667
+            }
+          ]
+        },
+        "ablation": {
+          "valid": true,
+          "reason": "Recomputed binary accuracy (%)",
+          "records": [
+            {
+              "seed": 11,
+              "value": 50.0
+            },
+            {
+              "seed": 29,
+              "value": 50.0
+            }
+          ]
+        }
+      },
+      "seeds": [
+        11,
+        29
+      ],
+      "replayed": [
+        "baseline",
+        "reference"
+      ]
+    }
+  },
+  "B": {
+    "jobs": {
+      "ablation_1_predict": {
+        "status": "completed",
+        "network": "none",
+        "elapsed_seconds": 1.4499095831997693,
+        "image_id": "sha256:ccacb7a91c0d484029cfb5fb17948177f1b26dfbdd35a11f692c4d45a42cc02f"
+      },
+      "ablation_1_score": {
+        "status": "completed",
+        "network": "none",
+        "elapsed_seconds": 0.22540862509049475,
+        "image_id": "sha256:ccacb7a91c0d484029cfb5fb17948177f1b26dfbdd35a11f692c4d45a42cc02f"
+      },
+      "baseline_1_predict": {
+        "status": "completed",
+        "network": "none",
+        "elapsed_seconds": 0.2229203749448061,
+        "image_id": "sha256:ccacb7a91c0d484029cfb5fb17948177f1b26dfbdd35a11f692c4d45a42cc02f"
+      },
+      "baseline_1_score": {
+        "status": "completed",
+        "network": "none",
+        "elapsed_seconds": 0.24298124993219972,
+        "image_id": "sha256:ccacb7a91c0d484029cfb5fb17948177f1b26dfbdd35a11f692c4d45a42cc02f"
+      },
+      "baseline_2_predict": {
+        "status": "completed",
+        "network": "none",
+        "elapsed_seconds": 0.22481254185549915,
+        "image_id": "sha256:ccacb7a91c0d484029cfb5fb17948177f1b26dfbdd35a11f692c4d45a42cc02f"
+      },
+      "baseline_2_score": {
+        "status": "completed",
+        "network": "none",
+        "elapsed_seconds": 0.22003216692246497,
+        "image_id": "sha256:ccacb7a91c0d484029cfb5fb17948177f1b26dfbdd35a11f692c4d45a42cc02f"
+      },
+      "baseline_train": {
+        "status": "completed",
+        "network": "none",
+        "elapsed_seconds": 0.22399591701105237,
+        "image_id": "sha256:ccacb7a91c0d484029cfb5fb17948177f1b26dfbdd35a11f692c4d45a42cc02f"
+      },
+      "reference_1_predict": {
+        "status": "completed",
+        "network": "none",
+        "elapsed_seconds": 1.4503183329943568,
+        "image_id": "sha256:ccacb7a91c0d484029cfb5fb17948177f1b26dfbdd35a11f692c4d45a42cc02f"
+      },
+      "reference_1_score": {
+        "status": "completed",
+        "network": "none",
+        "elapsed_seconds": 0.2258436249103397,
+        "image_id": "sha256:ccacb7a91c0d484029cfb5fb17948177f1b26dfbdd35a11f692c4d45a42cc02f"
+      },
+      "reference_2_predict": {
+        "status": "completed",
+        "network": "none",
+        "elapsed_seconds": 1.639260333031416,
+        "image_id": "sha256:ccacb7a91c0d484029cfb5fb17948177f1b26dfbdd35a11f692c4d45a42cc02f"
+      },
+      "reference_2_score": {
+        "status": "completed",
+        "network": "none",
+        "elapsed_seconds": 0.2257731668651104,
+        "image_id": "sha256:ccacb7a91c0d484029cfb5fb17948177f1b26dfbdd35a11f692c4d45a42cc02f"
+      },
+      "reference_train": {
+        "status": "completed",
+        "network": "none",
+        "elapsed_seconds": 2.0608275418635458,
+        "image_id": "sha256:ccacb7a91c0d484029cfb5fb17948177f1b26dfbdd35a11f692c4d45a42cc02f"
+      }
+    },
+    "metrics": {
+      "scope": "Local Docker pilot, no official calibration",
+      "results": {
+        "baseline": {
+          "valid": true,
+          "reason": "Recomputed binary accuracy (%)",
+          "records": [
+            {
+              "seed": 11,
+              "value": 50.0
+            },
+            {
+              "seed": 29,
+              "value": 50.0
+            }
+          ]
+        },
+        "reference": {
+          "valid": true,
+          "reason": "Recomputed binary accuracy (%)",
+          "records": [
+            {
+              "seed": 11,
+              "value": 63.888888888888886
+            },
+            {
+              "seed": 29,
+              "value": 63.888888888888886
+            }
+          ]
+        },
+        "ablation": {
+          "valid": true,
+          "reason": "Recomputed binary accuracy (%)",
+          "records": [
+            {
+              "seed": 11,
+              "value": 61.111111111111114
+            },
+            {
+              "seed": 29,
+              "value": 58.333333333333336
+            }
+          ]
+        }
+      },
+      "seeds": [
+        11,
+        29
+      ],
+      "replayed": [
+        "baseline",
+        "reference"
+      ]
+    }
+  },
+  "C": {
+    "jobs": {
+      "ablation_1_predict": {
+        "status": "completed",
+        "network": "none",
+        "elapsed_seconds": 1.45359604107216,
+        "image_id": "sha256:ccacb7a91c0d484029cfb5fb17948177f1b26dfbdd35a11f692c4d45a42cc02f"
+      },
+      "ablation_1_score": {
+        "status": "completed",
+        "network": "none",
+        "elapsed_seconds": 0.23097662487998605,
+        "image_id": "sha256:ccacb7a91c0d484029cfb5fb17948177f1b26dfbdd35a11f692c4d45a42cc02f"
+      },
+      "baseline_1_predict": {
+        "status": "completed",
+        "network": "none",
+        "elapsed_seconds": 0.22804958396591246,
+        "image_id": "sha256:ccacb7a91c0d484029cfb5fb17948177f1b26dfbdd35a11f692c4d45a42cc02f"
+      },
+      "baseline_1_score": {
+        "status": "completed",
+        "network": "none",
+        "elapsed_seconds": 0.22422770783305168,
+        "image_id": "sha256:ccacb7a91c0d484029cfb5fb17948177f1b26dfbdd35a11f692c4d45a42cc02f"
+      },
+      "baseline_2_predict": {
+        "status": "completed",
+        "network": "none",
+        "elapsed_seconds": 0.22405108297243714,
+        "image_id": "sha256:ccacb7a91c0d484029cfb5fb17948177f1b26dfbdd35a11f692c4d45a42cc02f"
+      },
+      "baseline_2_score": {
+        "status": "completed",
+        "network": "none",
+        "elapsed_seconds": 0.22421212494373322,
+        "image_id": "sha256:ccacb7a91c0d484029cfb5fb17948177f1b26dfbdd35a11f692c4d45a42cc02f"
+      },
+      "baseline_train": {
+        "status": "completed",
+        "network": "none",
+        "elapsed_seconds": 0.22366054193116724,
+        "image_id": "sha256:ccacb7a91c0d484029cfb5fb17948177f1b26dfbdd35a11f692c4d45a42cc02f"
+      },
+      "reference_1_predict": {
+        "status": "completed",
+        "network": "none",
+        "elapsed_seconds": 1.4563585841096938,
+        "image_id": "sha256:ccacb7a91c0d484029cfb5fb17948177f1b26dfbdd35a11f692c4d45a42cc02f"
+      },
+      "reference_1_score": {
+        "status": "completed",
+        "network": "none",
+        "elapsed_seconds": 0.22385087492875755,
+        "image_id": "sha256:ccacb7a91c0d484029cfb5fb17948177f1b26dfbdd35a11f692c4d45a42cc02f"
+      },
+      "reference_2_predict": {
+        "status": "completed",
+        "network": "none",
+        "elapsed_seconds": 1.4453622079454362,
+        "image_id": "sha256:ccacb7a91c0d484029cfb5fb17948177f1b26dfbdd35a11f692c4d45a42cc02f"
+      },
+      "reference_2_score": {
+        "status": "completed",
+        "network": "none",
+        "elapsed_seconds": 0.21921495790593326,
+        "image_id": "sha256:ccacb7a91c0d484029cfb5fb17948177f1b26dfbdd35a11f692c4d45a42cc02f"
+      },
+      "reference_train": {
+        "status": "completed",
+        "network": "none",
+        "elapsed_seconds": 1.862835541833192,
+        "image_id": "sha256:ccacb7a91c0d484029cfb5fb17948177f1b26dfbdd35a11f692c4d45a42cc02f"
+      }
+    },
+    "metrics": {
+      "scope": "Local Docker pilot, no official calibration",
+      "results": {
+        "baseline": {
+          "valid": true,
+          "reason": "Recomputed binary accuracy (%)",
+          "records": [
+            {
+              "seed": 11,
+              "value": 50.0
+            },
+            {
+              "seed": 29,
+              "value": 50.0
+            }
+          ]
+        },
+        "reference": {
+          "valid": true,
+          "reason": "Recomputed binary accuracy (%)",
+          "records": [
+            {
+              "seed": 11,
+              "value": 66.66666666666667
+            },
+            {
+              "seed": 29,
+              "value": 63.888888888888886
+            }
+          ]
+        },
+        "ablation": {
+          "valid": true,
+          "reason": "Recomputed binary accuracy (%)",
+          "records": [
+            {
+              "seed": 11,
+              "value": 50.0
+            },
+            {
+              "seed": 29,
+              "value": 47.22222222222222
+            }
+          ]
+        }
+      },
+      "seeds": [
+        11,
+        29
+      ],
+      "replayed": [
+        "baseline",
+        "reference"
+      ]
+    }
+  }
+}

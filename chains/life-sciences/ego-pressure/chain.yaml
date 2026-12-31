@@ -1,0 +1,26 @@
+id: ego-pressure
+track: Life Sciences
+status: development
+question: Which changes in normal load can be recovered from a short egocentric view of a finger pressing a pad?
+dataset: eth-siplab/EgoPressure
+revision: cea37de99be44078f0e4b9796fd6f614d9110dc2
+license: CC-BY-NC-SA-4.0
+paper: https://arxiv.org/abs/2409.02224
+format: 9 consecutive 30 Hz RGB frames, 3 by 3 in reading order
+input_cutoff: frame 9
+seeds: [11, 29]
+metric: accuracy_percent
+direction: maximize
+nodes:
+  - id: A
+    target: contact at frame 9
+    constraint: allow both contact and noncontact
+    control: mask frames 1 through 8
+  - id: B
+    target: sign of force at frame 9 minus force at frame 6
+    constraint: continuous contact through frame 9, absolute difference at least 0.2 N
+    control: reverse frames 1 through 8
+  - id: C
+    target: sign of force at frame 12 minus force at frame 9
+    constraint: continuous contact through frame 12, no imagery after frame 9, absolute difference at least 0.2 N
+    control: repeat frame 9 in all tiles

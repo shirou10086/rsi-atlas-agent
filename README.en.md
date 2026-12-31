@@ -2,6 +2,8 @@
 
 [简体中文](README.md) | **English**
 
+The standalone [RSI for Bio biomechanics pilot](experiments/ego_contact_force/) estimates and forecasts normal contact force from EgoPressure videos. It runs outside the formal evaluation pipeline.
+
 This project starts with the materials already prepared in step 9 and provides steps 10–15 of the original Paper-chain-pipline: **accept a task package → freeze a release → solve independently → run experiments → produce evaluation results**.
 
 It does not select or generate new tasks from papers, and pilot attempts made during task preparation do not count as official participant results. A solver can work with the public task package alone. Official scoring additionally requires the private ground truth, evaluator, reference metrics, and trusted frozen release held by the evaluation team.
